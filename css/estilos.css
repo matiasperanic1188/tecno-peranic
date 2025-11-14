@@ -1,0 +1,114 @@
+/*import de fuente*/
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@1,300;1,400;1,700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Open Sans', sans-serif;
+    background-image: linear-gradient(to bottom, #ffffff, #d2c7ff, #a48fff, #6f56ff, #0002fb);
+    background-color: #0002fb;
+}
+.header {
+    height: 100vh;
+    background-image: url(../assets/img/header\ 2.jpeg);
+    background-size: cover;
+    background-position: right;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.contenedorLogo{
+    width: 30%;
+    display: inline-block;
+    padding-top: 20px;
+}
+.logo{
+    width: 60%;
+}
+.navegacion{
+    display: inline-block;
+    width: 60%;
+    text-align: right;
+}
+.listaItem{
+    list-style: none;
+    display: inline-block;
+    padding-left: 20px;
+    padding-top: 0%;
+    padding-bottom: 10%;
+}
+/*anclas de la navegacion*/
+.linkNav{
+    text-decoration: none;
+    color: #0002fb;
+    font-size: 1.5rem;
+
+    /*estilados del titulo principal del index*/
+}
+.contenedorTituloHeader{
+    position: relative;
+    left: 1%;
+color: #0002fb;
+margin-top: 10%;
+}
+
+.main
+
+.sectionCards{
+    text-align: center;
+    height: 85vh;
+    margin: 0 auto
+
+}
+.sectionCards h2{
+    font-size: 2rem;
+    font-family: sans-serif;
+    padding-top: 10px;
+    height: 20vh;
+}
+.card{
+    width: 30%;
+    display: inline-block;
+    box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+-webkit-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+-moz-box-shadow: 10px 10px 5px 0px rgba(0,0,0,0.75);
+
+}
+.card img{
+    width: 90%;
+    height: 40vh;
+    object-fit: initial;
+}
+
+.footer{
+    height: 50vh
+}
+
+.face{
+    position: fixed;
+    right:85px;
+    bottom: 20px;
+}
+.fa-facebook{
+    color: #0002fb;
+    font-size: 2rem;
+}
+.insta{
+    position: fixed;
+    right: 55px;
+    bottom: 20px;
+}
+.fa-instagram{
+    color: #e6085a;
+    font-size: 2rem;
+}
+.wsp{
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+}
+.fa-whatsapp{
+    color: chartreuse;
+    font-size: 2rem;
+}
